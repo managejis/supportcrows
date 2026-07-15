@@ -1,0 +1,540 @@
+    /*
+    Flaticon icon font: Flaticon
+    Creation date: 27/07/2019 09:36
+    */
+
+    @font-face {
+  font-family: "Flaticon";
+  src: url("./Flaticon.eot");
+  src: url("./Flaticon.eot?#iefix") format("embedded-opentype"),
+       url("./Flaticon.woff2") format("woff2"),
+       url("./Flaticon.woff") format("woff"),
+       url("./Flaticon.ttf") format("truetype"),
+       url("./Flaticon.svg#Flaticon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: "Flaticon";
+    src: url("./Flaticon.svg#Flaticon") format("svg");
+  }
+}
+
+    .fi:before{
+        display: inline-block;
+  font-family: "Flaticon";
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-decoration: inherit;
+  text-rendering: optimizeLegibility;
+  text-transform: none;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  font-smoothing: antialiased;
+    }
+
+    .flaticon-cell-phone:before { content: "\f100"; }
+.flaticon-play-button:before { content: "\f101"; }
+.flaticon-straight-quotes:before { content: "\f102"; }
+.flaticon-blocks-with-angled-cuts:before { content: "\f103"; }
+.flaticon-question-mark:before { content: "\f104"; }
+.flaticon-business:before { content: "\f105"; }
+.flaticon-technology:before { content: "\f106"; }
+.flaticon-arrows:before { content: "\f107"; }
+.flaticon-interface:before { content: "\f108"; }
+.flaticon-standing-up-man:before { content: "\f109"; }
+.flaticon-graph-line-screen:before { content: "\f10a"; }
+.flaticon-smartphone-call:before { content: "\f10b"; }
+.flaticon-electric-light-bulb:before { content: "\f10c"; }
+.flaticon-e-mail-envelope:before { content: "\f10d"; }
+.flaticon-tool:before { content: "\f10e"; }
+.flaticon-computer:before { content: "\f10f"; }
+.flaticon-paper-bag:before { content: "\f110"; }
+.flaticon-dollar-symbol:before { content: "\f111"; }
+.flaticon-chart-of-columns:before { content: "\f112"; }
+.flaticon-quotation-mark:before { content: "\f113"; }
+.flaticon-speech-bubble-outline-of-rectangular-shape:before { content: "\f114"; }
+.flaticon-circle:before { content: "\f115"; }
+.flaticon-telephone:before { content: "\f116"; }
+.flaticon-three:before { content: "\f117"; }
+.flaticon-symbol:before { content: "\f118"; }
+.flaticon-left-quote:before { content: "\f119"; }
+.flaticon-line:before { content: "\f11a"; }
+.flaticon-sign:before { content: "\f11b"; }
+.flaticon-delete:before { content: "\f11c"; }
+.flaticon-new-email-outline:before { content: "\f11d"; }
+.flaticon-menu-button:before { content: "\f11e"; }
+.flaticon-check-symbol:before { content: "\f11f"; }
+.flaticon-round:before { content: "\f120"; }
+.flaticon-arrows-1:before { content: "\f121"; }
+.flaticon-home-location-marker:before { content: "\f122"; }
+.flaticon-house-outline:before { content: "\f123"; }
+.flaticon-security-badge:before { content: "\f124"; }
+.flaticon-boat-anchor:before { content: "\f125"; }
+.flaticon-computer-screen:before { content: "\f126"; }
+.flaticon-clock:before { content: "\f127"; }
+.flaticon-woman-and-child-holding-hands:before { content: "\f128"; }
+.flaticon-lightbulb-idea:before { content: "\f129"; }
+.flaticon-home:before { content: "\f12a"; }
+.flaticon-arrows-2:before { content: "\f12b"; }
+.flaticon-delete-cross:before { content: "\f12c"; }
+.flaticon-location:before { content: "\f12d"; }
+.flaticon-cross:before { content: "\f12e"; }
+.flaticon-arrows-3:before { content: "\f12f"; }
+.flaticon-technology-1:before { content: "\f130"; }
+.flaticon-fax-with-phone:before { content: "\f131"; }
+.flaticon-boat-anchor-1:before { content: "\f132"; }
+.flaticon-24-hours-support:before { content: "\f133"; }
+.flaticon-interface-1:before { content: "\f134"; }
+.flaticon-interface-2:before { content: "\f135"; }
+.flaticon-three-stacks-of-coins:before { content: "\f136"; }
+.flaticon-photo:before { content: "\f137"; }
+.flaticon-phone-book:before { content: "\f138"; }
+.flaticon-social-media:before { content: "\f139"; }
+.flaticon-layers:before { content: "\f13a"; }
+.flaticon-pin:before { content: "\f13b"; }
+.flaticon-edit-document:before { content: "\f13c"; }
+.flaticon-people:before { content: "\f13d"; }
+.flaticon-quote:before { content: "\f13e"; }
+.flaticon-volunteer:before { content: "\f13f"; }
+.flaticon-support:before { content: "\f140"; }
+.flaticon-fax:before { content: "\f141"; }
+.flaticon-music:before { content: "\f142"; }
+.flaticon-music-1:before { content: "\f143"; }
+.flaticon-shape:before { content: "\f144"; }
+.flaticon-cogwheel:before { content: "\f145"; }
+.flaticon-heart:before { content: "\f146"; }
+.flaticon-arrows-4:before { content: "\f147"; }
+.flaticon-shapes:before { content: "\f148"; }
+.flaticon-home-1:before { content: "\f149"; }
+.flaticon-cross-1:before { content: "\f14a"; }
+.flaticon-line-1:before { content: "\f14b"; }
+.flaticon-right-arrow:before { content: "\f14c"; }
+.flaticon-arrows-5:before { content: "\f14d"; }
+.flaticon-play-button-1:before { content: "\f14e"; }
+.flaticon-home-2:before { content: "\f14f"; }
+.flaticon-time:before { content: "\f150"; }
+.flaticon-bullhorn:before { content: "\f151"; }
+.flaticon-technology-2:before { content: "\f152"; }
+.flaticon-food:before { content: "\f153"; }
+.flaticon-coin:before { content: "\f154"; }
+.flaticon-smartphone:before { content: "\f155"; }
+.flaticon-nature:before { content: "\f156"; }
+.flaticon-email:before { content: "\f157"; }
+.flaticon-light-bulb:before { content: "\f158"; }
+.flaticon-letter:before { content: "\f159"; }
+.flaticon-magnifying-glass:before { content: "\f15a"; }
+.flaticon-technology-3:before { content: "\f15b"; }
+.flaticon-search:before { content: "\f15c"; }
+.flaticon-rocket-launch:before { content: "\f15d"; }
+.flaticon-multimedia:before { content: "\f15e"; }
+.flaticon-support-1:before { content: "\f15f"; }
+.flaticon-search-1:before { content: "\f160"; }
+.flaticon-bag:before { content: "\f161"; }
+.flaticon-correct:before { content: "\f162"; }
+.flaticon-video-camera:before { content: "\f163"; }
+.flaticon-stats:before { content: "\f164"; }
+.flaticon-arrows-6:before { content: "\f165"; }
+.flaticon-arrows-7:before { content: "\f166"; }
+.flaticon-arrows-8:before { content: "\f167"; }
+.flaticon-arrows-9:before { content: "\f168"; }
+.flaticon-arrows-10:before { content: "\f169"; }
+.flaticon-menu:before { content: "\f16a"; }
+.flaticon-checked:before { content: "\f16b"; }
+.flaticon-line-2:before { content: "\f16c"; }
+.flaticon-truck:before { content: "\f16d"; }
+.flaticon-coin-1:before { content: "\f16e"; }
+.flaticon-headphones:before { content: "\f16f"; }
+.flaticon-shopping-bag:before { content: "\f170"; }
+.flaticon-money:before { content: "\f171"; }
+.flaticon-money-1:before { content: "\f172"; }
+.flaticon-garbage:before { content: "\f173"; }
+.flaticon-placeholder:before { content: "\f174"; }
+.flaticon-heart-1:before { content: "\f175"; }
+.flaticon-settings:before { content: "\f176"; }
+.flaticon-magnifying-glass-1:before { content: "\f177"; }
+.flaticon-link:before { content: "\f178"; }
+.flaticon-star:before { content: "\f179"; }
+.flaticon-tag:before { content: "\f17a"; }
+.flaticon-printer:before { content: "\f17b"; }
+.flaticon-share:before { content: "\f17c"; }
+.flaticon-house:before { content: "\f17d"; }
+.flaticon-phone-call:before { content: "\f17e"; }
+.flaticon-shopping-bag-1:before { content: "\f17f"; }
+.flaticon-envelope:before { content: "\f180"; }
+.flaticon-bars:before { content: "\f181"; }
+.flaticon-remove:before { content: "\f182"; }
+.flaticon-time-1:before { content: "\f183"; }
+.flaticon-check:before { content: "\f184"; }
+.flaticon-link-1:before { content: "\f185"; }
+.flaticon-check-1:before { content: "\f186"; }
+.flaticon-add:before { content: "\f187"; }
+.flaticon-wallet:before { content: "\f188"; }
+.flaticon-menu-1:before { content: "\f189"; }
+.flaticon-placeholder-1:before { content: "\f18a"; }
+.flaticon-home-3:before { content: "\f18b"; }
+.flaticon-phone-call-1:before { content: "\f18c"; }
+.flaticon-play-button-2:before { content: "\f18d"; }
+.flaticon-anchor:before { content: "\f18e"; }
+.flaticon-arrows-11:before { content: "\f18f"; }
+.flaticon-signs:before { content: "\f190"; }
+.flaticon-menu-2:before { content: "\f191"; }
+.flaticon-contact:before { content: "\f192"; }
+.flaticon-wallet-1:before { content: "\f193"; }
+.flaticon-arrows-12:before { content: "\f194"; }
+.flaticon-calendar:before { content: "\f195"; }
+.flaticon-picture:before { content: "\f196"; }
+.flaticon-picture-1:before { content: "\f197"; }
+.flaticon-play-button-3:before { content: "\f198"; }
+.flaticon-play-button-4:before { content: "\f199"; }
+.flaticon-success:before { content: "\f19a"; }
+.flaticon-add-1:before { content: "\f19b"; }
+.flaticon-clock-1:before { content: "\f19c"; }
+.flaticon-home-4:before { content: "\f19d"; }
+.flaticon-placeholder-2:before { content: "\f19e"; }
+.flaticon-users:before { content: "\f19f"; }
+.flaticon-users-1:before { content: "\f1a0"; }
+.flaticon-unlink:before { content: "\f1a1"; }
+.flaticon-layers-1:before { content: "\f1a2"; }
+.flaticon-idea:before { content: "\f1a3"; }
+.flaticon-interface-3:before { content: "\f1a4"; }
+.flaticon-up-arrow:before { content: "\f1a5"; }
+.flaticon-arrows-13:before { content: "\f1a6"; }
+.flaticon-arrows-14:before { content: "\f1a7"; }
+.flaticon-arrows-15:before { content: "\f1a8"; }
+.flaticon-close:before { content: "\f1a9"; }
+.flaticon-user:before { content: "\f1aa"; }
+.flaticon-bar-chart:before { content: "\f1ab"; }
+.flaticon-speech-bubble:before { content: "\f1ac"; }
+.flaticon-placeholder-3:before { content: "\f1ad"; }
+.flaticon-technology-4:before { content: "\f1ae"; }
+.flaticon-stick-man:before { content: "\f1af"; }
+.flaticon-technology-5:before { content: "\f1b0"; }
+.flaticon-link-2:before { content: "\f1b1"; }
+.flaticon-trophy:before { content: "\f1b2"; }
+.flaticon-open-book:before { content: "\f1b3"; }
+.flaticon-donation:before { content: "\f1b4"; }
+.flaticon-money-2:before { content: "\f1b5"; }
+.flaticon-drawing:before { content: "\f1b6"; }
+.flaticon-trophy-1:before { content: "\f1b7"; }
+.flaticon-layers-2:before { content: "\f1b8"; }
+.flaticon-envelope-1:before { content: "\f1b9"; }
+.flaticon-line-chart:before { content: "\f1ba"; }
+.flaticon-home-5:before { content: "\f1bb"; }
+.flaticon-play-button-5:before { content: "\f1bc"; }
+.flaticon-interface-4:before { content: "\f1bd"; }
+.flaticon-bar-chart-1:before { content: "\f1be"; }
+.flaticon-message:before { content: "\f1bf"; }
+.flaticon-care:before { content: "\f1c0"; }
+.flaticon-quality:before { content: "\f1c1"; }
+.flaticon-agenda:before { content: "\f1c2"; }
+.flaticon-shirt:before { content: "\f1c3"; }
+.flaticon-team:before { content: "\f1c4"; }
+.flaticon-maps-and-flags:before { content: "\f1c5"; }
+.flaticon-delete-1:before { content: "\f1c6"; }
+.flaticon-cancel:before { content: "\f1c7"; }
+.flaticon-logout:before { content: "\f1c8"; }
+.flaticon-line-chart-1:before { content: "\f1c9"; }
+.flaticon-menu-3:before { content: "\f1ca"; }
+.flaticon-like:before { content: "\f1cb"; }
+.flaticon-bar-chart-2:before { content: "\f1cc"; }
+.flaticon-money-3:before { content: "\f1cd"; }
+.flaticon-briefcase:before { content: "\f1ce"; }
+.flaticon-agenda-1:before { content: "\f1cf"; }
+.flaticon-technology-6:before { content: "\f1d0"; }
+.flaticon-arrows-16:before { content: "\f1d1"; }
+.flaticon-menu-4:before { content: "\f1d2"; }
+.flaticon-coins:before { content: "\f1d3"; }
+.flaticon-photo-1:before { content: "\f1d4"; }
+.flaticon-shield:before { content: "\f1d5"; }
+.flaticon-mail:before { content: "\f1d6"; }
+.flaticon-group:before { content: "\f1d7"; }
+.flaticon-collaboration:before { content: "\f1d8"; }
+.flaticon-fruit:before { content: "\f1d9"; }
+.flaticon-water:before { content: "\f1da"; }
+.flaticon-heart-2:before { content: "\f1db"; }
+.flaticon-first-aid-kit:before { content: "\f1dc"; }
+.flaticon-tshirt:before { content: "\f1dd"; }
+.flaticon-book:before { content: "\f1de"; }
+.flaticon-water-bottle:before { content: "\f1df"; }
+.flaticon-medicine:before { content: "\f1e0"; }
+.flaticon-hamburger:before { content: "\f1e1"; }
+.flaticon-donation-1:before { content: "\f1e2"; }
+.flaticon-adoption:before { content: "\f1e3"; }
+.flaticon-donation-2:before { content: "\f1e4"; }
+.flaticon-heart-3:before { content: "\f1e5"; }
+.flaticon-reading:before { content: "\f1e6"; }
+.flaticon-coin-2:before { content: "\f1e7"; }
+.flaticon-call:before { content: "\f1e8"; }
+.flaticon-email-1:before { content: "\f1e9"; }
+.flaticon-email-2:before { content: "\f1ea"; }
+.flaticon-instagram:before { content: "\f1eb"; }
+.flaticon-hand:before { content: "\f1ec"; }
+.flaticon-placeholder-4:before { content: "\f1ed"; }
+.flaticon-volunteer-1:before { content: "\f1ee"; }
+.flaticon-volunteer-2:before { content: "\f1ef"; }
+.flaticon-donation-3:before { content: "\f1f0"; }
+.flaticon-harvest:before { content: "\f1f1"; }
+.flaticon-marker:before { content: "\f1f2"; }
+.flaticon-medication:before { content: "\f1f3"; }
+.flaticon-heart-4:before { content: "\f1f4"; }
+.flaticon-charity:before { content: "\f1f5"; }
+.flaticon-tree:before { content: "\f1f6"; }
+.flaticon-architecture-and-city:before { content: "\f1f7"; }
+.flaticon-tree-1:before { content: "\f1f8"; }
+.flaticon-location-pin:before { content: "\f1f9"; }
+    
+    $font-Flaticon-cell-phone: "\f100";
+    $font-Flaticon-play-button: "\f101";
+    $font-Flaticon-straight-quotes: "\f102";
+    $font-Flaticon-blocks-with-angled-cuts: "\f103";
+    $font-Flaticon-question-mark: "\f104";
+    $font-Flaticon-business: "\f105";
+    $font-Flaticon-technology: "\f106";
+    $font-Flaticon-arrows: "\f107";
+    $font-Flaticon-interface: "\f108";
+    $font-Flaticon-standing-up-man: "\f109";
+    $font-Flaticon-graph-line-screen: "\f10a";
+    $font-Flaticon-smartphone-call: "\f10b";
+    $font-Flaticon-electric-light-bulb: "\f10c";
+    $font-Flaticon-e-mail-envelope: "\f10d";
+    $font-Flaticon-tool: "\f10e";
+    $font-Flaticon-computer: "\f10f";
+    $font-Flaticon-paper-bag: "\f110";
+    $font-Flaticon-dollar-symbol: "\f111";
+    $font-Flaticon-chart-of-columns: "\f112";
+    $font-Flaticon-quotation-mark: "\f113";
+    $font-Flaticon-speech-bubble-outline-of-rectangular-shape: "\f114";
+    $font-Flaticon-circle: "\f115";
+    $font-Flaticon-telephone: "\f116";
+    $font-Flaticon-three: "\f117";
+    $font-Flaticon-symbol: "\f118";
+    $font-Flaticon-left-quote: "\f119";
+    $font-Flaticon-line: "\f11a";
+    $font-Flaticon-sign: "\f11b";
+    $font-Flaticon-delete: "\f11c";
+    $font-Flaticon-new-email-outline: "\f11d";
+    $font-Flaticon-menu-button: "\f11e";
+    $font-Flaticon-check-symbol: "\f11f";
+    $font-Flaticon-round: "\f120";
+    $font-Flaticon-arrows-1: "\f121";
+    $font-Flaticon-home-location-marker: "\f122";
+    $font-Flaticon-house-outline: "\f123";
+    $font-Flaticon-security-badge: "\f124";
+    $font-Flaticon-boat-anchor: "\f125";
+    $font-Flaticon-computer-screen: "\f126";
+    $font-Flaticon-clock: "\f127";
+    $font-Flaticon-woman-and-child-holding-hands: "\f128";
+    $font-Flaticon-lightbulb-idea: "\f129";
+    $font-Flaticon-home: "\f12a";
+    $font-Flaticon-arrows-2: "\f12b";
+    $font-Flaticon-delete-cross: "\f12c";
+    $font-Flaticon-location: "\f12d";
+    $font-Flaticon-cross: "\f12e";
+    $font-Flaticon-arrows-3: "\f12f";
+    $font-Flaticon-technology-1: "\f130";
+    $font-Flaticon-fax-with-phone: "\f131";
+    $font-Flaticon-boat-anchor-1: "\f132";
+    $font-Flaticon-24-hours-support: "\f133";
+    $font-Flaticon-interface-1: "\f134";
+    $font-Flaticon-interface-2: "\f135";
+    $font-Flaticon-three-stacks-of-coins: "\f136";
+    $font-Flaticon-photo: "\f137";
+    $font-Flaticon-phone-book: "\f138";
+    $font-Flaticon-social-media: "\f139";
+    $font-Flaticon-layers: "\f13a";
+    $font-Flaticon-pin: "\f13b";
+    $font-Flaticon-edit-document: "\f13c";
+    $font-Flaticon-people: "\f13d";
+    $font-Flaticon-quote: "\f13e";
+    $font-Flaticon-volunteer: "\f13f";
+    $font-Flaticon-support: "\f140";
+    $font-Flaticon-fax: "\f141";
+    $font-Flaticon-music: "\f142";
+    $font-Flaticon-music-1: "\f143";
+    $font-Flaticon-shape: "\f144";
+    $font-Flaticon-cogwheel: "\f145";
+    $font-Flaticon-heart: "\f146";
+    $font-Flaticon-arrows-4: "\f147";
+    $font-Flaticon-shapes: "\f148";
+    $font-Flaticon-home-1: "\f149";
+    $font-Flaticon-cross-1: "\f14a";
+    $font-Flaticon-line-1: "\f14b";
+    $font-Flaticon-right-arrow: "\f14c";
+    $font-Flaticon-arrows-5: "\f14d";
+    $font-Flaticon-play-button-1: "\f14e";
+    $font-Flaticon-home-2: "\f14f";
+    $font-Flaticon-time: "\f150";
+    $font-Flaticon-bullhorn: "\f151";
+    $font-Flaticon-technology-2: "\f152";
+    $font-Flaticon-food: "\f153";
+    $font-Flaticon-coin: "\f154";
+    $font-Flaticon-smartphone: "\f155";
+    $font-Flaticon-nature: "\f156";
+    $font-Flaticon-email: "\f157";
+    $font-Flaticon-light-bulb: "\f158";
+    $font-Flaticon-letter: "\f159";
+    $font-Flaticon-magnifying-glass: "\f15a";
+    $font-Flaticon-technology-3: "\f15b";
+    $font-Flaticon-search: "\f15c";
+    $font-Flaticon-rocket-launch: "\f15d";
+    $font-Flaticon-multimedia: "\f15e";
+    $font-Flaticon-support-1: "\f15f";
+    $font-Flaticon-search-1: "\f160";
+    $font-Flaticon-bag: "\f161";
+    $font-Flaticon-correct: "\f162";
+    $font-Flaticon-video-camera: "\f163";
+    $font-Flaticon-stats: "\f164";
+    $font-Flaticon-arrows-6: "\f165";
+    $font-Flaticon-arrows-7: "\f166";
+    $font-Flaticon-arrows-8: "\f167";
+    $font-Flaticon-arrows-9: "\f168";
+    $font-Flaticon-arrows-10: "\f169";
+    $font-Flaticon-menu: "\f16a";
+    $font-Flaticon-checked: "\f16b";
+    $font-Flaticon-line-2: "\f16c";
+    $font-Flaticon-truck: "\f16d";
+    $font-Flaticon-coin-1: "\f16e";
+    $font-Flaticon-headphones: "\f16f";
+    $font-Flaticon-shopping-bag: "\f170";
+    $font-Flaticon-money: "\f171";
+    $font-Flaticon-money-1: "\f172";
+    $font-Flaticon-garbage: "\f173";
+    $font-Flaticon-placeholder: "\f174";
+    $font-Flaticon-heart-1: "\f175";
+    $font-Flaticon-settings: "\f176";
+    $font-Flaticon-magnifying-glass-1: "\f177";
+    $font-Flaticon-link: "\f178";
+    $font-Flaticon-star: "\f179";
+    $font-Flaticon-tag: "\f17a";
+    $font-Flaticon-printer: "\f17b";
+    $font-Flaticon-share: "\f17c";
+    $font-Flaticon-house: "\f17d";
+    $font-Flaticon-phone-call: "\f17e";
+    $font-Flaticon-shopping-bag-1: "\f17f";
+    $font-Flaticon-envelope: "\f180";
+    $font-Flaticon-bars: "\f181";
+    $font-Flaticon-remove: "\f182";
+    $font-Flaticon-time-1: "\f183";
+    $font-Flaticon-check: "\f184";
+    $font-Flaticon-link-1: "\f185";
+    $font-Flaticon-check-1: "\f186";
+    $font-Flaticon-add: "\f187";
+    $font-Flaticon-wallet: "\f188";
+    $font-Flaticon-menu-1: "\f189";
+    $font-Flaticon-placeholder-1: "\f18a";
+    $font-Flaticon-home-3: "\f18b";
+    $font-Flaticon-phone-call-1: "\f18c";
+    $font-Flaticon-play-button-2: "\f18d";
+    $font-Flaticon-anchor: "\f18e";
+    $font-Flaticon-arrows-11: "\f18f";
+    $font-Flaticon-signs: "\f190";
+    $font-Flaticon-menu-2: "\f191";
+    $font-Flaticon-contact: "\f192";
+    $font-Flaticon-wallet-1: "\f193";
+    $font-Flaticon-arrows-12: "\f194";
+    $font-Flaticon-calendar: "\f195";
+    $font-Flaticon-picture: "\f196";
+    $font-Flaticon-picture-1: "\f197";
+    $font-Flaticon-play-button-3: "\f198";
+    $font-Flaticon-play-button-4: "\f199";
+    $font-Flaticon-success: "\f19a";
+    $font-Flaticon-add-1: "\f19b";
+    $font-Flaticon-clock-1: "\f19c";
+    $font-Flaticon-home-4: "\f19d";
+    $font-Flaticon-placeholder-2: "\f19e";
+    $font-Flaticon-users: "\f19f";
+    $font-Flaticon-users-1: "\f1a0";
+    $font-Flaticon-unlink: "\f1a1";
+    $font-Flaticon-layers-1: "\f1a2";
+    $font-Flaticon-idea: "\f1a3";
+    $font-Flaticon-interface-3: "\f1a4";
+    $font-Flaticon-up-arrow: "\f1a5";
+    $font-Flaticon-arrows-13: "\f1a6";
+    $font-Flaticon-arrows-14: "\f1a7";
+    $font-Flaticon-arrows-15: "\f1a8";
+    $font-Flaticon-close: "\f1a9";
+    $font-Flaticon-user: "\f1aa";
+    $font-Flaticon-bar-chart: "\f1ab";
+    $font-Flaticon-speech-bubble: "\f1ac";
+    $font-Flaticon-placeholder-3: "\f1ad";
+    $font-Flaticon-technology-4: "\f1ae";
+    $font-Flaticon-stick-man: "\f1af";
+    $font-Flaticon-technology-5: "\f1b0";
+    $font-Flaticon-link-2: "\f1b1";
+    $font-Flaticon-trophy: "\f1b2";
+    $font-Flaticon-open-book: "\f1b3";
+    $font-Flaticon-donation: "\f1b4";
+    $font-Flaticon-money-2: "\f1b5";
+    $font-Flaticon-drawing: "\f1b6";
+    $font-Flaticon-trophy-1: "\f1b7";
+    $font-Flaticon-layers-2: "\f1b8";
+    $font-Flaticon-envelope-1: "\f1b9";
+    $font-Flaticon-line-chart: "\f1ba";
+    $font-Flaticon-home-5: "\f1bb";
+    $font-Flaticon-play-button-5: "\f1bc";
+    $font-Flaticon-interface-4: "\f1bd";
+    $font-Flaticon-bar-chart-1: "\f1be";
+    $font-Flaticon-message: "\f1bf";
+    $font-Flaticon-care: "\f1c0";
+    $font-Flaticon-quality: "\f1c1";
+    $font-Flaticon-agenda: "\f1c2";
+    $font-Flaticon-shirt: "\f1c3";
+    $font-Flaticon-team: "\f1c4";
+    $font-Flaticon-maps-and-flags: "\f1c5";
+    $font-Flaticon-delete-1: "\f1c6";
+    $font-Flaticon-cancel: "\f1c7";
+    $font-Flaticon-logout: "\f1c8";
+    $font-Flaticon-line-chart-1: "\f1c9";
+    $font-Flaticon-menu-3: "\f1ca";
+    $font-Flaticon-like: "\f1cb";
+    $font-Flaticon-bar-chart-2: "\f1cc";
+    $font-Flaticon-money-3: "\f1cd";
+    $font-Flaticon-briefcase: "\f1ce";
+    $font-Flaticon-agenda-1: "\f1cf";
+    $font-Flaticon-technology-6: "\f1d0";
+    $font-Flaticon-arrows-16: "\f1d1";
+    $font-Flaticon-menu-4: "\f1d2";
+    $font-Flaticon-coins: "\f1d3";
+    $font-Flaticon-photo-1: "\f1d4";
+    $font-Flaticon-shield: "\f1d5";
+    $font-Flaticon-mail: "\f1d6";
+    $font-Flaticon-group: "\f1d7";
+    $font-Flaticon-collaboration: "\f1d8";
+    $font-Flaticon-fruit: "\f1d9";
+    $font-Flaticon-water: "\f1da";
+    $font-Flaticon-heart-2: "\f1db";
+    $font-Flaticon-first-aid-kit: "\f1dc";
+    $font-Flaticon-tshirt: "\f1dd";
+    $font-Flaticon-book: "\f1de";
+    $font-Flaticon-water-bottle: "\f1df";
+    $font-Flaticon-medicine: "\f1e0";
+    $font-Flaticon-hamburger: "\f1e1";
+    $font-Flaticon-donation-1: "\f1e2";
+    $font-Flaticon-adoption: "\f1e3";
+    $font-Flaticon-donation-2: "\f1e4";
+    $font-Flaticon-heart-3: "\f1e5";
+    $font-Flaticon-reading: "\f1e6";
+    $font-Flaticon-coin-2: "\f1e7";
+    $font-Flaticon-call: "\f1e8";
+    $font-Flaticon-email-1: "\f1e9";
+    $font-Flaticon-email-2: "\f1ea";
+    $font-Flaticon-instagram: "\f1eb";
+    $font-Flaticon-hand: "\f1ec";
+    $font-Flaticon-placeholder-4: "\f1ed";
+    $font-Flaticon-volunteer-1: "\f1ee";
+    $font-Flaticon-volunteer-2: "\f1ef";
+    $font-Flaticon-donation-3: "\f1f0";
+    $font-Flaticon-harvest: "\f1f1";
+    $font-Flaticon-marker: "\f1f2";
+    $font-Flaticon-medication: "\f1f3";
+    $font-Flaticon-heart-4: "\f1f4";
+    $font-Flaticon-charity: "\f1f5";
+    $font-Flaticon-tree: "\f1f6";
+    $font-Flaticon-architecture-and-city: "\f1f7";
+    $font-Flaticon-tree-1: "\f1f8";
+    $font-Flaticon-location-pin: "\f1f9";
